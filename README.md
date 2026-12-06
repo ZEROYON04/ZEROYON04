@@ -1,12 +1,16 @@
-<h1 align="center">Hi 👋, I'm ZEROYONN</h1>
-<h3 align="center">An undergraduate student</h3>
+<p align="center">日本語 | <a href="https://github.com/ZEROYON04/ZEROYON04/blob/main/README.en.md">English</a></p>
 
-- 🌱 I’m learning **Information Security**
-- 📝 I might write an articles on [https://zenn.dev/zeroyonn](https://zenn.dev/zeroyonn)
+<h1 align="center">こんにちは 👋 ZEROYONN です</h1>
+<h3 align="center">B4</h3>
 
-- 2026/08: Security Camp 2026 Vocational Class of C(Threat Analysis)
-- 2024/04: Registered Information Security Specialist Examination - Passed
-- 2023/10: Applied Information Technology Engineer Examination
+- 🌱 **情報セキュリティ**を勉強しています。
+- 卒業研究はzkVMのSSIへの応用を研究しています。
+- 📝 [https://zenn.dev/zeroyonn](https://zenn.dev/zeroyonn) で記事を書くかもしれません
+
+- 2026/12: セキュリティ・キャンプ2026 オンライン 中級コース チューター
+- 2026/08: セキュリティ・キャンプ2026 全国大会 専門コース C（脅威解析）
+- 2024/04: 情報処理安全確保支援士試験 合格
+- 2023/10: 応用情報技術者試験 合格
 
 <br />
 
