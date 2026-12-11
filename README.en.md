@@ -5,6 +5,7 @@
 
 - 🌱 I’m learning **Information Security**
 - 📝 I might write articles on [https://zenn.dev/zeroyonn](https://zenn.dev/zeroyonn)
+- 🌐 Portfolio: [https://portfolio.zeroyonn.dev/](https://portfolio.zeroyonn.dev/)
 
 - 2026/12: Security Camp Online 2026 - Tutor (Intermediate Course)
 - 2026/08: Security Camp 2026 Vocational Class of C(Threat Analysis)

@@ -6,6 +6,7 @@
 - 🌱 **情報セキュリティ**を勉強しています。
 - 卒業研究はzkVMのSSIへの応用を研究しています。
 - 📝 [https://zenn.dev/zeroyonn](https://zenn.dev/zeroyonn) で記事を書くかもしれません
+- 🌐 ポートフォリオ: [https://portfolio.zeroyonn.dev/](https://portfolio.zeroyonn.dev/)
 
 - 2026/12: セキュリティ・キャンプ2026 オンライン 中級コース チューター
 - 2026/08: セキュリティ・キャンプ2026全国大会 専門コースC【脅威解析クラス】
